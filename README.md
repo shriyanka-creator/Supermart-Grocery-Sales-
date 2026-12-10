@@ -17,6 +17,7 @@ Retail analytics project exploring sales, profit margins, discount impact, and r
 
 ## Dashboard & Analysis Workflow
 1. Format the raw CSV data as an Excel Table and build PivotTables by **Category**, **Sub-Category**, **Region**, and **City**.
-2. Dashboard file uploaded <img width="4104" height="1786" alt="image" src="https://github.com/user-attachments/assets/068819a1-1f2a-45f0-a2b0-29248cbfdeae" />
+2. Dashboard file uploaded <img width="4104" height="1786" alt="image" src="https://github.com/user-attachments/assets/13fa4dbc-5d74-4913-b206-e668bf988f8c" />
+
 3. Add a **Profit Margin** calculated field (`= Profit / Sales`) formatted as a percentage.
 4. Combine PivotCharts, KPI cards, and **Region** / **Category** slicers with report connections for interactive filtering.
